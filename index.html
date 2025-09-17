@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Transformando Nuestro Entorno</title>
+  <style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #e6f7fb;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+}
+
+header {
+  background: #4cb3e2;
+  color: white;
+  padding: 20px 0;
+}
+
+header h1 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  list-style: none;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.hero {
+  background: url('https://source.unsplash.com/1600x500/?environment,community') no-repeat center center/cover;
+  color: white;
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 25px;
+  background: #03a9f4;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.educacion .grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.educacion img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 10px;
+}
+
+.educacion p {
+  margin-bottom: 15px;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.card {
+  background: #ffffff;
+  flex: 1 1 250px;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Testimonios */
+.testimonios {
+  background: #d1f0f7;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+blockquote {
+  font-style: italic;
+  font-size: 1.2rem;
+  margin-top: 20px;
+  color: #333;
+}
+
+blockquote footer {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+footer {
+  background: #0288d1;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 768px) {
+  .hero h2 {
+    font-size: 1.8rem;
+  }
+
+  .educacion .grid {
+    flex-direction: column;
+  }
+
+  nav ul {
+    flex-direction: column;
+  }
+
+  .cards {
+    flex-direction: column;
+  }
+}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>🌍 Transformando Nuestro Entorno</h1>
+      <nav>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#educacion">Educación</a></li>
+          <li><a href="#beneficios">Beneficios</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section id="educacion" class="educacion">
+    <div class="container">
+      <h2>¿Por qué educarnos sobre el reciclaje?</h2>
+      <div class="grid">
+        <div>
+          <p>La educación ambiental nos permite comprender cómo nuestras decisiones diarias afectan el planeta. Con pequeñas acciones como reciclar, reutilizar o reducir el uso de plásticos, podemos hacer una gran diferencia.</p>
+          <p>Además, el conocimiento compartido impulsa cambios positivos en la comunidad. Al educar a niños, jóvenes y adultos, formamos generaciones comprometidas con el cuidado del medio ambiente.</p>
+          <p>Iniciativas como talleres escolares, campañas de recolección y proyectos colaborativos fomentan la participación activa.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+   <section id="educacion" class="educacion">
+    <div class="container">
+      <h2>¿Qué enseñanza nos deja el reciclaje?</h2>
+      <div class="grid">
+        <div>
+          <p>nos proporciona una idea de cómo contribuir y aportar ese granito de arena a la construcción de un mundo mejor,
+            de un mundo donde se respete el medio ambiente y se ayude a preservarlo.</p>
+
+
+        </div>
+        <img src="https://www.simlevante.com/wp-content/uploads/2022/10/waste-management-edited.png" alt="Educación sobre reciclaje" />
+      </div>
+    </div>
+  </section>
+
+  <section id="beneficios" class="beneficios">
+    <div class="container">
+      <h2>Beneficios del Reciclaje</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>♻️ Menos residuos</h3>
+          <p>Reducimos la cantidad de basura en vertederos y espacios públicos.</p>
+        </div>
+        <div class="card">
+          <h3>🌱 Conservación</h3>
+          <p>Protegemos recursos naturales como el agua, la flora y la fauna.</p>
+        </div>
+        <div class="card">
+          <h3>🤝 Comunidad</h3>
+          <p>Fomentamos la cooperación y solidaridad entre vecinos.</p>
+        </div>
+        <div class="card">
+          <h3>💡 Creatividad</h3>
+          <p>Convertimos residuos en arte, mobiliario u objetos útiles.</p>
+        </div>
+        <div class="card">
+          <h3>📚 Educación continua</h3>
+          <p>Aprendemos constantemente nuevas formas de cuidar el planeta.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  </footer>
+</body>
+</html>
